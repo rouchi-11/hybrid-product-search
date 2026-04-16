@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+
+# Index files 
+index/
+
+# Dataset
+train.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Reports
+test_report.json
+
+# OS files
+.DS_Store
+Thumbs.db
